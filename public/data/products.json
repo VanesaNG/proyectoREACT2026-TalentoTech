@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza napolitana",
+    "description": "Pizza con tomate",
+    "price": 10000,
+    "image": "/img/footware/pizza.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Pizza primavera",
+    "description": "Pizza con huevo",
+    "price": 11000,
+    "image": "/img/footware/pizza.jpg"
+  }
+]

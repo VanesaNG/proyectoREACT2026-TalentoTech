@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { ItemList } from "../ItemList/ItemList";
+import { getProducts } from "../../services/productsService";
 
 export const ItemListContainer = () => {
   const [products, setProducts] = useState([]);
@@ -10,13 +11,7 @@ export const ItemListContainer = () => {
 
   useEffect(() => {
     console.log("Se ejecutó el useEffect");
-    fetch("/data/products.json")
-      .then((res) => {
-        if (!res.ok) {
-          throw new Error("Error. No se pudo cargar los productos");
-        }
-        return res.json();
-      })
+    getProducts()
       .then((data) => {
         setProducts(data);
       })

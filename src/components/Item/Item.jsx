@@ -1,6 +1,8 @@
+import "./Item.css";
+
 export const Item = ({ name, description, price, image, children }) => {
   return (
-    <article>
+    <article className="tarjeta">
       <img src={image} />
       <h3>{name}</h3>
       <p>{description}</p>
